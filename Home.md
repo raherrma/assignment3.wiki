@@ -14,7 +14,7 @@
 ### 2 DESCRIPTION
 In this assignment, you are expected work in groups and develop a Web site for people who
 wants to give away items for free and people who are looking for free stuff (e.g., old TVs, beds
-etc.).
+etc.).<br>
 A visitor accessing the main page of the website should see a list of categories and recently
 added items. If the user clicks on any these categories, the recently added items should just
 include the items in the selected category. Users should be able to register and send messages
