@@ -23,7 +23,7 @@ The website should provide a responsive user experience by exchanging all the da
 server, and update the parts of a web page – without reloading the whole page, but by using
 JQuery Ajax methods.<br>
 The description provided here is very brief, you should complete the missing bits in design,
-implementation etc. and come up with a full sensible story and solution (be creative!).
+implementation etc. and come up with a full sensible story and solution (be creative!).<br>
 You should submit a one page report along with the code explaining, how you organised the
 collaboration among team members (e.g., meetings!), and the reasoning behind your design,
 and implementation choices (database design, performance, security, frameworks etc.).
