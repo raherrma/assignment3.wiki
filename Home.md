@@ -18,10 +18,10 @@ etc.).<br>
 A visitor accessing the main page of the website should see a list of categories and recently
 added items. If the user clicks on any these categories, the recently added items should just
 include the items in the selected category. Users should be able to register and send messages
-to each other regarding an item.
+to each other regarding an item.<br>
 The website should provide a responsive user experience by exchanging all the data with the
 server, and update the parts of a web page – without reloading the whole page, but by using
-JQuery Ajax methods.
+JQuery Ajax methods.<br>
 The description provided here is very brief, you should complete the missing bits in design,
 implementation etc. and come up with a full sensible story and solution (be creative!).
 You should submit a one page report along with the code explaining, how you organised the
